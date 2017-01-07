@@ -1,10 +1,10 @@
 # Subsystems
 ## Chassis, Mobility and Systems Integration
-* Team Lead: TBD
-* Lead Mentor:
+* Team Lead: Martina & Kyle
+* Lead Mentor: Mr. Richards
 
 ### CAD Integration
-* [Part Numbering System]
+* Part Numbering System
 * [Link to GrabCAD project]
 
 ## Scaling Subsystem
@@ -27,4 +27,4 @@
 ### Harnessing
 * [Block Diagram]
 * [Sensor/Actuator List]
-* [Software Repository | https://github.com/KentridgeRobotics/2017Robot-Controls]
+* [Software Repository](https://github.com/KentridgeRobotics/2017Robot-Controls)
