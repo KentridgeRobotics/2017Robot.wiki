@@ -1,3 +1,6 @@
+# Planning
+* [Milestones and Schedule]
+
 # Subsystems
 ## Chassis, Mobility and Systems Integration
 * Team Lead: Martina & Kyle
