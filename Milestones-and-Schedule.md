@@ -12,7 +12,7 @@
 * Subsystem preps for CDR on Wednesday
 
 ### Wednesday
-* Conceptual Design Review
+*Conceptual Design Review*
 * Subsystem Leads Present Competing Design Concepts
 * Review Paper Robot
 * Agreed upon Scopes and responsibilities
