@@ -1,5 +1,5 @@
 # Planning
-* [Milestones and Schedule]
+* [Milestones and Schedule](/KentridgeRobotics/2017Robot/wiki/Milestones-and-Schedule)
 
 # Subsystems
 ## Chassis, Mobility and Systems Integration
