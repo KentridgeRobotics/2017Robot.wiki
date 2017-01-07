@@ -3,6 +3,7 @@
 ### Saturday
 * Concepts, Brainstorming 
 * Define Subgroups and Team Leads
+* All team Leads with Github accounts and added to the organization.
 * Identify new Quartermaster
 * Prepare for CDR on Wednesday
 
