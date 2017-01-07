@@ -22,12 +22,7 @@
 * Team Lead: Derek
 * Lead Mentor:
 
-## Control Subsystem
+## [Control Subsystem](/KentridgeRobotics/2017Robot/wiki/Controls-Subsystem-Home)
 * Team Lead: Aaron/Brendan
 * Lead Mentor: @cpdupuis
 * Harnessing Mentor: @unchapped
-
-### Harnessing
-* [Block Diagram]
-* [Sensor/Actuator List]
-* [Software Repository](https://github.com/KentridgeRobotics/2017Robot-Controls)
