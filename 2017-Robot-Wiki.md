@@ -1,6 +1,7 @@
 # Subsystems
 ## Chassis, Mobility and Systems Integration
 * Team Lead: TBD
+* Lead Mentor:
 
 ### CAD Integration
 * [Part Numbering System]
@@ -8,16 +9,22 @@
 
 ## Scaling Subsystem
 * Team Lead: Thomas
+* Lead Mentor:
 
 ## Gear Retrieval Subsystem
 * Team Lead: Philip
+* Lead Mentor:
 
 ## Shooter Subsystem
 * Team Lead: Derek
+* Lead Mentor:
 
 ## Control Subsystem
 * Team Lead: Aaron/Brendan
+* Lead Mentor: @cpdupuis
+* Harnessing Mentor: @unchapped
 
 ### Harnessing
 * [Block Diagram]
 * [Sensor/Actuator List]
+* [Software Repository | https://github.com/KentridgeRobotics/2017Robot-Controls]
