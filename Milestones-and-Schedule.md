@@ -7,17 +7,21 @@
 * Identify new Quartermaster
 * Prepare for CDR on Wednesday
 
-### Monday
-* Get Kit
-* Inventory Review, Sorting Parts
-* Subsystem preps for CDR on Wednesday
-
-### Wednesday
 *Conceptual Design Review*
 * Subsystem Leads Present Competing Design Concepts
 * Review Paper Robot
+* Major Trades (Pneumatics, Electronics, Wheelbase)
 * Agreed upon Scopes and responsibilities
 * Contingency Plans, Establish relative Subsystem Importance
+
+
+### Monday
+* Get Kit
+* Inventory Review, Sorting Parts
+
+### Wednesday
+
+### Friday
 
 ## Week 2.
 ### Saturday:
