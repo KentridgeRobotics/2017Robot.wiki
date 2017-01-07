@@ -1,5 +1,26 @@
 # Design Milestones
+## Week 1
+### Saturday
+* Concepts, Brainstorming 
+* Define Subgroups and Team Leads
+* Prepare for CDR on Wednesday
 
+### Monday
+* Subsystem preps for CDR on Wednesday
 
+### Wednesday
+* Conceptual Design Review
+** Subsystem Leads Present Competing Design Concepts
+** Review Paper Robot
+** Agreed upon Scopes and responsibilities
+** Contingency Plans, Establish relative Subsystem Importance
+
+## Week 2.
+### Saturday:
+* Preliminary Design Review
+** Subsystem Space Claims
+** Subsystem Motor/Sensor counts
+** Harnessing Block Diagram
+** Intial BOM for material Ordering.
 
 # Google Calendar
