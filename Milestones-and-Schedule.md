@@ -30,5 +30,3 @@
 * Subsystem Motor/Sensor counts
 * Harnessing Block Diagram
 * Intial BOM for material Ordering.
-
-# Google Calendar
