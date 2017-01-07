@@ -4,7 +4,8 @@ KRR-[S][0000]
 
 Where [0000] is a unique 4-digit number, and [S] Represents a Subsystem Identifier from the following table:
 
-|| Identifier "S" || Subsystem ||
+| Identifier "S" | Subsystem |
+| ---- | ---- |
 | C | Chassis/Drive Train |
 | S | Scaling |
 | H | sHooter |
