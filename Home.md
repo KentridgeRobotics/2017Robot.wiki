@@ -7,7 +7,7 @@
 * Lead Mentor: Mr. Richards
 
 ### CAD Integration
-* Part Numbering System
+* [Part Numbering System](/KentridgeRobotics/2017Robot/wiki/Part-Numbering-Standard)
 * [Link to GrabCAD project]
 
 ## Scaling Subsystem
