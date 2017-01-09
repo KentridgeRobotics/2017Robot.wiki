@@ -3,9 +3,9 @@ For Internally Designed Components, part numbers shall follow the following Stan
 KRR-[S][0000][-YY]
 
 Where:
-* [0000] is a unique 4-digit number by subsystem
+* 0000 is a unique 4-digit number by subsystem
 * -YY represents an optional dash number for multiple configuration parts, Leading zeros are required for single-digit parts
-* [S] Represents a Subsystem Identifier from the following table:
+* S Represents a Subsystem Identifier from the following table:
 
 | Identifier "S" | Subsystem |
 | ---- | ---- |
