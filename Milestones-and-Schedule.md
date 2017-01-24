@@ -30,3 +30,8 @@
 * Subsystem Motor/Sensor counts
 * Harnessing Block Diagram
 * Intial BOM for material Ordering.
+
+## Week 3. 
+*Finalize designs
+* Space claim 
+* Parts orders still pending
