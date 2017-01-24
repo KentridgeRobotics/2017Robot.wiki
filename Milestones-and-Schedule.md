@@ -32,6 +32,99 @@
 * Intial BOM for material Ordering.
 
 ## Week 3. 
-*Finalize designs
-* Space claim 
+### Monday
+*Work on finalizing designs
+* start Space claim 
 * Parts orders still pending
+
+### Wednesday 
+*Continue space claim 
+*Finalize motor claim
+*Shooter mechanism CAD review 
+
+###Friday 
+* get hopper design and space claim done for shooter team 
+* start control box prototype 
+* 
+
+## Week 2
+###Saturday 
+### Monday
+*
+*
+*
+### Tuesday 
+*
+*
+*
+### Wednesday
+*
+*
+*
+### Friday
+*
+*
+*
+## Week 3
+*Finalizing cad and beginning prototypes 
+### Saturday
+*Recieve electronics 
+### Monday
+*
+*
+*
+### Wednesday
+*
+*
+*
+### Friday
+*
+*
+*
+## Week 4
+*Start Hard Manufacturing 
+*Turn in awards
+
+### Saturday
+*
+*
+*
+
+
+### Monday 
+*
+*
+*
+### Wednesday
+*
+*
+*
+### Friday 
+*
+*
+*
+## Week 5
+*Start drive team training 
+*
+### Saturday
+*
+*
+*
+
+### Monday 
+*
+*
+*
+### Wednesday
+*
+*
+*
+### Friday 
+*
+*
+*
+Week 6 
+### Saturday 
+*
+*
+*
