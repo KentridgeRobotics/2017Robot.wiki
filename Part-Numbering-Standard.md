@@ -1,6 +1,6 @@
 For Internally Designed Components, part numbers shall follow the following Standard. These numbers shall be used for all files (.prt, .asm, .pdfs) or drawings describing a certain part
 
-KRR-[S][0000][-YY]
+KRR-[S][0000][-YY] [Optional Plaintext Description]
 
 Where:
 * 0000 is a unique 4-digit number by subsystem
@@ -14,3 +14,9 @@ Where:
 | H | sHooter |
 | G | Gear Recovery |
 | N | coNtrol Systems |
+
+h3. Examples
+
+* "KRR-C0001 Chassis Right Frame Bar.sldprt"
+* "KRR-C0027 Chassis Assembly.sldasm"
+* "KRR-N0008 Control box.sldasm"
