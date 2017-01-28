@@ -1,0 +1,15 @@
+- Check and update wheel brackets
+- Purchase chains (McLendons
+- Purchase aluminum tubing (Home Depot or other)
+- 190 thou' thick sprocket (waterjetted at 1983) 
+- Extra wheels (Amazon)
+- Hubs + motor mounts (3D printed)
+- Steel inserts 
+- 5/8th" bolts at 4.5 inches for big wheels
+-200 rivets 3/16th diameter (McLendons)
+- Copper Hammerite textured paint (Online)
+- 2 turn buckles
+- 2 trunk latches (smaller is better) 
+- 14' piano hinge
+-1/4 MDF or birch plywood (ask Mr. Boyce)
+- b-32 + 4-40 thread inserts for the MDF or birch plywood  
