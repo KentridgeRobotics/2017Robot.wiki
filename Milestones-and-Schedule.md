@@ -78,7 +78,7 @@
 *
 *
 ### Friday
-*
+* Start ordering parts for second chassis
 *
 *
 ## Week 4
@@ -107,7 +107,7 @@
 *Start drive team training 
 *
 ### Saturday
-*
+*Finish second chassis 
 *
 *
 
@@ -127,4 +127,6 @@ Week 6
 ### Saturday 
 *
 *
-*
+*Bag and Tag 
+
+Week 0 Scrimages 
